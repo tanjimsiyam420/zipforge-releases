@@ -1,8 +1,1 @@
-{
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/tanjimsiyam420/zipforge-releases/releases/download/v1.0/ZipForge-v1.0.apk",
-  "changelog": "",
-  "minVersionCode": 0,
-  "sizeBytes": 0
-}
+{"versionCode":2,"versionName":"1.0","apkUrl":"https:\/\/github.com\/tanjimsiyam420\/zipforge-releases\/releases\/download\/v1.0\/ZipForge.apk","changelog":"Minor bug Fixed","minVersionCode":0,"sizeBytes":13016410}
